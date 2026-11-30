@@ -34,9 +34,17 @@
 ---
 
 ### 🏅 Certifications
+<p align="center">
+  <a href="https://www.credly.com/badges/7ae15f6d-cae0-4e69-8808-75b8c959bb36/public_url" target="_blank">
+    <img
+      src="./assets/amd-rocm-certified-associate.webp"
+      alt="AMD ROCm Certified Associate"
+      width="150"
+    />
+  </a>
+</p>
 
 - AMD ROCm Certified Associate
-- NAVTTC Cybersecurity Certification
 
 ---
 
