@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Danish Kumar 👋
 
-<!--
-**danishkumar26/danishkumar26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Associate | Offensive Security | AI/LLM Security Engineering**
 
-Here are some ideas to get you started:
+### 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛡️ Focused on offensive security, red teaming, and security engineering.
+- 🔍 Interested in penetration testing, vulnerability research, and threat intelligence.
+- 🤖 Building AI-powered cybersecurity tools and exploring LLM security.
+- 🧠 Exploring adversarial robustness, model red teaming, and context-aware AI.
+- ⚙️ Interested in security automation, Python development, and intelligent systems.
+- 🤝 Open to collaborating on cybersecurity and AI-driven projects.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+**Cybersecurity & Offensive Security**
+
+`Red Teaming` `Penetration Testing` `Threat Modeling` `Vulnerability Assessment` `DFIR` `MITRE ATT&CK`
+
+**AI & Machine Learning**
+
+`Machine Learning` `LLMs` `NLP` `Ollama` `Adversarial Robustness` `Model Red Teaming`
+
+**Programming & Backend**
+
+`Python` `JavaScript` `TypeScript` `FastAPI` `React` `Next.js` `Spring Boot`
+
+**Databases & Infrastructure**
+
+`PostgreSQL` `Redis` `Docker` `AWS` `GitHub Actions`
+
+---
+
+### 🏅 Certifications
+
+- AMD ROCm Certified Associate
+- NAVTTC Cybersecurity Certification
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=danishkumar26&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=danishkumar26&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=danishkumar26&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Securing systems. Exploring intelligence. Building solutions. 🚀</i>
+</p>
