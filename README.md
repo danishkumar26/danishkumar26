@@ -36,13 +36,13 @@
 ### 🏅 Certifications
 <p align="left">
   <a href="https://www.credly.com/badges/7ae15f6d-cae0-4e69-8808-75b8c959bb36/public_url">
-    <img src="./assets/amd-rocm-certified-associate.png" alt="AMD ROCm Certified Associate" width="180"/>
+    <img src="./assets/amd-rocm-certified-associate.png" alt="AMD ROCm Certified Associate" width="100"/>
   </a>
     <a href="https://www.credly.com/badges/5837f7b1-3b94-449d-a5a4-876bb764be63/public_url">
-    <img src="./assets/api-penetration-testing-12-hours.png" alt="API Penetration Testing 12-hours" width="180"/>
+    <img src="./assets/api-penetration-testing-12-hours.png" alt="API Penetration Testing 12-hours" width="100"/>
   </a>
   <a href="https://www.credly.com/badges/94b3cd5f-7924-423d-94eb-cf562a18d8d5/public_url">
-    <img src="./assets/api-security-fundamentals-25.png" alt="API Security Fundamentals" width="180"/>
+    <img src="./assets/api-security-fundamentals-25.png" alt="API Security Fundamentals" width="100"/>
   </a>
 </p>
 
