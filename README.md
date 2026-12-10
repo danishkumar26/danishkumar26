@@ -39,7 +39,7 @@
     <img src="./assets/amd-rocm-certified-associate.png" alt="AMD ROCm Certified Associate" width="180"/>
   </a>
     <a href="https://www.credly.com/badges/5837f7b1-3b94-449d-a5a4-876bb764be63/public_url">
-    <img src="./assets/api-penetration-testing-12-hours" alt="API Penetration Testing 12-hours" width="180"/>
+    <img src="./assets/api-penetration-testing-12-hours.png" alt="API Penetration Testing 12-hours" width="180"/>
   </a>
 </p>
 
